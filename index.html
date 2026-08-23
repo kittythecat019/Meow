@@ -1,26 +1,125 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>meow</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #f0f0f0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .window {
+      width: 420px;
+      background: white;
+      border: 1px solid #888;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    }
+
+    .titlebar {
+      height: 32px;
+      background: #f2f2f2;
+      display: flex;
+      align-items: center;
+      padding: 0 10px;
+      border-bottom: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .content {
+      padding: 25px;
+      display: flex;
+      gap: 18px;
+    }
+
+    .icon {
+      font-size: 38px;
+    }
+
+    .message {
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .buttons {
+      padding: 0 20px 20px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    button {
+      min-width: 85px;
+      padding: 6px 15px;
+      font-family: inherit;
+      font-size: 14px;
+      border: 1px solid #888;
+      background: #f5f5f5;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #e5e5e5;
+    }
+
+    button:active {
+      background: #d5d5d5;
+    }
+  </style>
 </head>
+
 <body>
 
-<h2>m có thích t ko?</h2>
+  <div class="window">
 
-<button onclick="downloadPrank()">Có</button>
-<button onclick="downloadPrank()">Không</button>
+    <div class="titlebar">
+      meow
+    </div>
 
-<script>
-function downloadPrank() {
-  const a = document.createElement("a");
+    <div class="content">
 
-  a.href = "Meow.html";
-  a.download = "not-meow-virus.html";
+      <div class="icon">❓</div>
 
-  a.click();
-}
-</script>
+      <div class="message">
+        M CÓ YÊU T KO
+      </div>
+
+    </div>
+
+    <div class="buttons">
+
+      <button onclick="downloadPrank()">
+        Có
+      </button>
+
+      <button onclick="downloadPrank()">
+        Không
+      </button>
+
+    </div>
+
+  </div>
+
+  <script>
+    function downloadPrank() {
+      const a = document.createElement("a");
+
+      // File trong project
+      a.href = "Meow.html";
+
+      // Tên file sau khi tải
+      a.download = "not-meow-virus.html";
+
+      a.click();
+    }
+  </script>
 
 </body>
-  </html>
+</html>
