@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>meow</title>
+</head>
+<body>
+
+<h2>m có thích t ko?</h2>
+
+<button onclick="downloadPrank()">Có</button>
+<button onclick="downloadPrank()">Không</button>
+
+<script>
+function downloadPrank() {
+  const a = document.createElement("a");
+
+  a.href = "file.html";
+  a.download = "not-meow-virus.html";
+
+  a.click();
+}
+</script>
+
+</body>
+  </html>
